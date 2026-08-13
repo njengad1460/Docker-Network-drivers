@@ -1,3 +1,4 @@
-variable "ec2_security" {
-  description = "this security group allow ssh to ec2 instance"
+variable "vpc_id" {
+  description = "VPC id where the security group will be created"
+  type        = string
 }
