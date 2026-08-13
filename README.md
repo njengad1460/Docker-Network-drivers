@@ -2,7 +2,7 @@
 
 This repository contains Terraform modules to deploy a small AWS infrastructure (VPC, subnet, security group, and compute instances) and demonstrates a hands-on exercise with Docker networking, including overlay networks for multi-host container communication.
 
- `screenshort/docker-overlay-demo.png`.
+![Docker overlay demo](screenshort/docker-overlay-demo.png)
 
 **Deploy the infrastructure**
 
